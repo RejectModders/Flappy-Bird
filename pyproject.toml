@@ -14,7 +14,7 @@ dependencies = [
 dev = [
     "basedpyright>=1.40.2",
     "isort>=6.1.0",
-    "nuitka>=4.4",
+    "nuitka>=4.4.1",
     "ruff>=0.17.6",
 ]
 
